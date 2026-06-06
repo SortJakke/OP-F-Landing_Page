@@ -1,11 +1,29 @@
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body{
-  font-family: Roboto, sans-serif;
-  background-color: #f4f4f4;
-  color: #1a1a1a;
+:root {
+  --background-primary: #f9faf8;
+  --background-secondary: #e5e7eb;
+  --text-primary: #1f2937;
+  --text-secondary: #e5e7eb;
+  --accent-color: #3882f6;
+  --background-dark: #1f2937;
+  --text-dark: #f9faf8;
+  --font-family: "Roboto", sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-primary);
+  color: var(--text-primary);
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button {
+  cursor: pointer;
 }
