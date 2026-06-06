@@ -27,3 +27,165 @@ a {
 button {
   cursor: pointer;
 }
+
+/* Header */
+header {
+  background-color: var(--background-dark);
+  color: var(--text-secondary);
+}
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text-dark);
+}
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+/* Hero Section */
+.hero {
+  background-color: var(--background-dark);
+  color: var(--text-secondary);
+}
+.hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  padding: 4rem 2rem;
+}
+.hero-text {
+  flex: 1;
+}
+.hero-image {
+  background-color: #7d7d7d;
+  color: var(--text-dark);
+  height: 264px;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-text h1 {
+  max-width: 300px;
+  color: var(--text-dark);
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+.hero-text p {
+  max-width: 500px;
+  font-size: 18px;
+  margin-bottom: 2rem;
+}
+.hero-button {
+  background-color: var(--accent-color);
+  color: var(--text-dark);
+  border: none;
+  padding: 0.5rem 2rem;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+/* Info Section */
+.info {
+  background-color: var(--background-primary);
+  color: var(--text-primary);
+}
+.info-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+.info-content h2 {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 2rem;
+}
+.info-items {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+.info-item {
+  border-radius: 8px;
+  padding: 4px;
+  width: 168px;
+}
+.info-image {
+  height: 168px;
+  border: 2px solid var(--accent-color);
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+/* Quote Section */
+.quote {
+  background-color: var(--background-secondary);
+  color: var(--text-primary);
+}
+.quote-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+}
+.quote blockquote {
+  font-size: 36px;
+}
+.quote blockquote p {
+  text-align: justify;
+  font-style: italic;
+}
+.quote blockquote cite {
+  display: block;
+  font-style: normal;
+  font-weight: 800;
+  text-align: end;
+}
+
+/* Call to Action Section */
+.cta-content {
+  background-color: var(--accent-color);
+  color: var(--text-dark);
+  max-width: 1200px;
+  border-radius: 8px;
+  margin: 6rem auto;
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 6rem;
+}
+.cta-text {
+  line-height: 2rem;
+}
+.cta-button {
+  border: 2px solid var(--text-dark);
+  color: var(--text-dark);
+  background-color: var(--accent-color);
+  padding: 0.5rem 2rem;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  background-color: var(--background-dark);
+  color: var(--text-secondary);
+}
+footer p{
+  text-align: center;
+  padding: 2rem 0;
+}
